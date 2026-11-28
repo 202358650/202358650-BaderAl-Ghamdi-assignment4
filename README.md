@@ -1,6 +1,6 @@
-# Bader | Developer Portfolio (Assignment 3)
+# Bader | Developer Portfolio (Assignment 4)
 
-**Live demo:** [https://202358650.github.io/202358650-BaderAl-Ghamdi-assignment3/](https://202358650.github.io/202358650-BaderAl-Ghamdi-assignment3/)
+**Live demo:** [https://202358650.github.io/202358650-BaderAl-Ghamdi-assignment4/](https://202358650.github.io/202358650-BaderAl-Ghamdi-assignment4/)
 
 ![Portfolio screenshot](assets/images/screenshot.webp)
 
@@ -8,7 +8,7 @@
 
 ## Project Description
 
-This is Assignment 3 of my personal developer portfolio. It builds on [Assignment 2](https://github.com/202358650/202358650-BaderAl-Ghamdi-assignment2) (tabs, live search, dark mode, basic form) and adds:
+This is Assignment 4, the final version of my personal developer portfolio. It brings together everything from [Assignment 2](https://github.com/202358650/202358650-BaderAl-Ghamdi-assignment2) (tabs, live search, dark mode, basic form) and [Assignment 3](https://github.com/202358650/202358650-BaderAl-Ghamdi-assignment3), which added:
 
 - A **quote of the day** loaded from an external API
 - A project list you can **search, filter, and sort** together
@@ -17,6 +17,8 @@ This is Assignment 3 of my personal developer portfolio. It builds on [Assignmen
 - **Performance** improvements (WebP images, lazy loading, deferred script)
 
 It uses plain HTML, CSS, and JavaScript. There is no framework and no build step.
+
+Assignment 4 adds the final documentation, a new AI usage report, and a video presentation with slides (see [Presentation](#presentation)).
 
 ---
 
@@ -53,8 +55,8 @@ It uses plain HTML, CSS, and JavaScript. There is no framework and no build step
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/202358650/202358650-BaderAl-Ghamdi-assignment3.git
-   cd 202358650-BaderAl-Ghamdi-assignment3
+   git clone https://github.com/202358650/202358650-BaderAl-Ghamdi-assignment4.git
+   cd 202358650-BaderAl-Ghamdi-assignment4
    ```
 2. Run it with **one** of these options:
    - **VS Code:** use the **Live Server** extension → right-click `index.html` → **Open with Live Server**.
@@ -68,7 +70,7 @@ It uses plain HTML, CSS, and JavaScript. There is no framework and no build step
 ## Project Structure
 
 ```text
-202358650-BaderAl-Ghamdi-assignment3/
+202358650-BaderAl-Ghamdi-assignment4/
 ├── README.md
 ├── index.html
 ├── css/styles.css
@@ -77,6 +79,9 @@ It uses plain HTML, CSS, and JavaScript. There is no framework and no build step
 ├── docs/
 │   ├── ai-usage-report.md
 │   └── technical-documentation.md
+├── presentation/
+│   ├── slides.pdf
+│   └── demo-video.mp4
 └── .gitignore
 ```
 
@@ -94,6 +99,28 @@ It uses plain HTML, CSS, and JavaScript. There is no framework and no build step
 **Lighthouse (desktop):** Performance 100 · Accessibility 100· Best Practices 100 · SEO 100 
 
 ---
+## Presentation
+
+- **Slides:** [presentation/slides.pdf](presentation/slides.pdf)
+- **Demo video (5–7 min):** [presentation/demo-video.mp4](presentation/demo-video.mp4)
+
+---
+
+## Documentation
+
+- [Technical documentation](docs/technical-documentation.md): architecture, features, state, performance, compatibility
+- [AI usage report](docs/ai-usage-report.md): tools, usage log and declaration
+
+---
+
+## AI Use
+
+I used **Claude** (Sonnet 5.5 and Opus 5.5) as a guide and reviewer
+
+- **Code:** I asked for step-by-step guidance and a skeleton with TODOs for `script.js`, then wrote the functions myself. I pasted each version back for review and fixed the bugs it found (saved-filter validation, timezone date bug, double tab switch, honest form message).
+- **Docs:** Claude helped structure and draft parts of the documentation, which I edited to match my real code and test results.
+- **Testing:** I tested everything myself in the browser and with Lighthouse.
+- **Assignment 4:** Claude reviewed my repo against the Assignment 4 brief and helped update the README, technical documentation and AI report. Full details are in [docs/ai-usage-report.md](docs/ai-usage-report.md).
 
 
 ## Author
