@@ -80,8 +80,8 @@ Assignment 4 adds the final documentation, a new AI usage report, and a video pr
 │   ├── ai-usage-report.md
 │   └── technical-documentation.md
 ├── presentation/
-│   ├── slides.pdf
-│   └── demo-video.mp4
+│   ├── Bader Portfolio – Assignment 4 Presentation.pdf
+│   └── demo-video.mp4.mov
 └── .gitignore
 ```
 
@@ -101,8 +101,8 @@ Assignment 4 adds the final documentation, a new AI usage report, and a video pr
 ---
 ## Presentation
 
-- **Slides:** [presentation/slides.pdf](presentation/slides.pdf)
-- **Demo video (5–7 min):** [presentation/demo-video.mp4](presentation/demo-video.mp4)
+- **Slides:** [Bader Portfolio – Assignment 4 Presentation.pdf](presentation/Bader%20Portfolio%20%E2%80%93%20Assignment%204%20Presentation.pdf)
+- **Demo video (5–7 min):** [demo-video.mp4.mov](presentation/demo-video.mp4.mov)
 
 ---
 
