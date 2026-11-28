@@ -1,15 +1,14 @@
-# Technical Documentation – Assignment 3
+# Technical Documentation – Assignment 4
 
-**Project:** Developer Portfolio (builds on Assignments 1 and 2)
-**Stack:** HTML5, CSS3, vanilla JavaScript (ES2020). No frameworks, no build step, no web fonts.
+**Project:** Developer Portfolio, final version (builds on Assignments 1–3)
+**Stack:** HTML5, CSS3, vanilla JavaScript.
 
-> Items marked **[FILL]** are measurements or results you must take yourself. Delete this note before submitting.
 
 ---
 
 ## 1. Overview
 
-A single-page portfolio with three tabs (About, Projects, Contact). New in Assignment 3:
+A single-page portfolio with three tabs (About, Projects, Contact). Assignment 4 is the final, polished version of the Assignment 3 site. The features below were built in Assignment 3:
 
 - Project cards are rendered from a JavaScript data array, with search, category filter, level filter and sorting
 - A live external API (daily quote) with error handling
@@ -25,12 +24,25 @@ A single-page portfolio with three tabs (About, Projects, Contact). New in Assig
 ├── css/styles.css        theming variables, layout, components
 ├── js/script.js          all behaviour (12 numbered sections)
 ├── assets/images/        compressed .webp project images
-└── docs/                 ai-usage-report.md, technical-documentation.md
+├── docs/                 ai-usage-report.md, technical-documentation.md
+├── presentation/         slides.pdf, demo-video.mp4
+└── .gitignore            keeps OS/editor files and AI evidence out of the repo
 ```
 
-## 3. Changes from Assignment 2
+## 3. Changes in Assignment 4
 
-### 3.1 `index.html`
+| Change | Detail |
+|---|---|
+| Repository | New repository `202358650-BaderAl-Ghamdi-assignment4`, deployed on its own GitHub Pages URL |
+| Documentation | README, this file and the AI usage report updated for Assignment 4; file renamed to `technical-documentation.md` (the old name had a space) |
+| Presentation | `presentation/` folder with the slides (PDF) and the demo video |
+| `.gitignore` | Restored, so AI evidence files (`conversations/`, `artifacts/`, `*-ai-evidence.zip`) are never committed |
+
+The application code (`index.html`, `css/styles.css`, `js/script.js`) is the same as the final Assignment 3 version. The sections below describe it.
+
+## 4. Changes from Assignment 2
+
+### 4.1 `index.html`
 
 | Change | Detail |
 |---|---|
@@ -44,7 +56,7 @@ A single-page portfolio with three tabs (About, Projects, Contact). New in Assig
 | Footer | Timer `<span id="visit-timer">` |
 | SEO | `<meta name="description">` added |
 
-### 3.2 `css/styles.css`
+### 4.2 `css/styles.css`
 
 | Change | Detail |
 |---|---|
@@ -56,7 +68,7 @@ A single-page portfolio with three tabs (About, Projects, Contact). New in Assig
 | New components | `.chip`, `.quote-box`, `.card-placeholder` (gradient + initials), `.btn` variants |
 | Fonts | System font stack, no web-font download |
 
-### 3.3 `js/script.js`
+### 4.3 `js/script.js`
 
 | Section | Technical detail |
 |---|---|
@@ -69,21 +81,21 @@ A single-page portfolio with three tabs (About, Projects, Contact). New in Assig
 | 6. Cards | `createProjectCard()` builds each card with `createEl`; image with `width`/`height`, `loading="lazy"`, `decoding="async"`, or a placeholder with initials when there is no image |
 | 7. Render | `renderProjects()` builds cards into a `DocumentFragment` and swaps them in with `replaceChildren()`; updates the level message, results count, empty state, reset button visibility and active chip; syncs the select values to state |
 | 8. Events | Each control updates the `filters` state, saves it (except search) and calls `renderProjects()` |
-| 9. Quote API | See 4.1 |
-| 10. Contact form | See 4.3 |
+| 9. Quote API | See 5.1 |
+| 10. Contact form | See 5.3 |
 | 11. Timer | `setInterval` every second; elapsed time from `Date.now() - startTime` (no accumulated drift); `mm:ss`, switching to `h:mm:ss` after an hour |
 | 12. Init | `showTab(getTabFromHash())`, `updateThemeButton()`, `renderProjects()`, `loadQuote()` |
 
-## 4. Feature Details
+## 5. Feature Details
 
-### 4.1 External API: Quote of the Day
+### 5.1 External API: Quote of the Day
 
 - Endpoint: `https://dummyjson.com/quotes/random` (public, no key)
 - `async/await` `fetch` with an `AbortController` (8 second timeout)
 - Failure handling: network error, timeout, non-OK status (`response.ok`) and unexpected JSON shape (missing `quote` or `author`) all fall into one `catch`, which shows a friendly message and a "Try again" button
 - Caching: the quote is stored in `localStorage` keyed by `toDateString()`, so the API is called at most once per day per browser. The cached object is type-checked before use
 
-### 4.2 State management
+### 5.2 State management
 
 | State | Where | Notes |
 |---|---|---|
@@ -94,7 +106,7 @@ A single-page portfolio with three tabs (About, Projects, Contact). New in Assig
 
 All storage access is wrapped in try/catch, so the site still works when storage is blocked (e.g. private browsing).
 
-### 4.3 Contact form validation
+### 5.3 Contact form validation
 
 - Rule map `fieldRules` (field id → function returning an error string, empty if valid)
 - Name: required, minimum 2 characters
@@ -104,11 +116,11 @@ All storage access is wrapped in try/catch, so the site still works when storage
 - Errors are shown in `<p>` elements linked with `aria-describedby`; invalid fields get `aria-invalid="true"`
 - On success the button is disabled briefly, then a message states plainly that this is a demo: the message passed validation but was **not sent**
 
-### 4.4 Complex logic summary
+### 5.4 Complex logic summary
 
 Filter + sort pipeline, level-dependent messages, multi-rule form validation and the visit timer (assignment section 3).
 
-## 5. Performance
+## 6. Performance
 
 Optimisations applied:
 
@@ -119,7 +131,7 @@ Optimisations applied:
 - API response cached daily
 - A2 leftovers removed (duplicate dark-mode rules, unused selectors)
 
-Lighthouse results (Chrome DevTools, local server, 2026-11-21, device mode: **[FILL: Mobile or Desktop]**):
+Lighthouse results (Chrome DevTools, local server, 2026-11-21, device mode: **Desktop**):
 
 | Category | Score |
 |---|---|
@@ -130,28 +142,32 @@ Lighthouse results (Chrome DevTools, local server, 2026-11-21, device mode: **[F
 
 Note: Lighthouse audits the page as loaded, so it mainly checks the default About tab. Scores on the deployed site may differ slightly.
 
-## 6. Accessibility
+## 7. Accessibility
 
 `lang` attribute, labelled controls, `aria-live` regions for the quote, results count and form feedback, `aria-describedby`/`aria-invalid` on form fields, visible `:focus-visible` outline, reduced-motion support, decorative placeholder marked `aria-hidden`, `alt` text on images, colors defined for light and dark themes. Lighthouse Accessibility score: 100.
 
-## 7. Compatibility
+## 8. Compatibility
 
 Uses `replaceChildren`, optional chaining, object spread and CSS custom properties, so it targets current evergreen browsers (no Internet Explorer support).
 
 | Browser | Result |
 |---|---|
-| Chrome (desktop) | [FILL] |
-| Safari (macOS) | [FILL] |
-| Firefox | [FILL] |
-| Mobile width (≤ 600px) | [FILL] |
+| Chrome (desktop) | Works; Lighthouse 100 in all four categories |
 
-## 8. Known Limitations
+
+## 9. Known Limitations
 
 - The contact form is a front-end demo; it does not send messages
 - The quote depends on a third-party API (`dummyjson.com`); when it is down, the user sees the error message and can retry
 - Project data is hard-coded in `script.js` (no backend or JSON file)
 - Image filenames are case-sensitive on GitHub Pages; keep them identical to the paths in `PROJECTS`
 
-## 9. Setup
+### Planned future work
+
+- Connect the contact form to a real service (e.g. Formspree) so messages are actually sent
+- Load projects from a JSON file or the GitHub API instead of a hard-coded array
+- Add a page or modal with more detail for each project
+
+## 10. Setup
 
 No build step. Open `index.html` in a browser, or serve the folder (`python3 -m http.server`) and open `http://localhost:8000`. The quote needs an internet connection.
