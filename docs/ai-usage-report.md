@@ -1,8 +1,8 @@
-# AI Usage Report – Assignment 3
+# AI Usage Report – Assignment 4
 
 **Student:** Bader Alghamdi | **ID:** 202358650
 
-> Everything marked **[FILL]** must be completed in your own words. Delete this note and all `[FILL]` markers before submitting.
+Assignment 4 is the final version of my Assignment 3 portfolio. The application code (`index.html`, `css/styles.css`, `js/script.js`) did not change, so the AI use for that code is documented in my [Assignment 3 AI usage report](https://github.com/202358650/202358650-BaderAl-Ghamdi-assignment3/blob/main/docs/ai-usage-report.md). This report covers the AI use for the Assignment 4 work: the repository, documentation and presentation.
 
 ---
 
@@ -10,34 +10,32 @@
 
 | Tool | How I used it |
 |------|---------------|
-| Claude (Sonnet 5.5) | Step-by-step guidance on moving the project cards from HTML into JavaScript; a skeleton outline for `script.js` and for `styles.css`; code review of `index.html`, `script.js` and `styles.css` (bugs, accessibility, contrast, requirement checklist); help structuring this report. |
-| **[FILL: any other tool, e.g. GitHub Copilot, ChatGPT, Cursor]** | **[FILL: exactly what it did]** |
-
-If no other tool was used, write: "No other AI tools were used."
+| Claude (Opus 5.5, Sonnet 5.5) | Compared my Assignment 3 repo with the Assignment 4 brief and listed what was missing; found problems in my new repo (wrong repo name, old draft docs uploaded, missing `.gitignore`, a space in the docs filename); updated the README, the technical documentation and this report; made the commits through my browser on GitHub. |
 
 ## 2. Benefits & Challenges
 
-**Benefits:** **[FILL: e.g. faster bug finding, learned a structure for state/render separation]**
+**Benefits:**
+I was confused about what Assignment 4 actually asked for, because it came less than a week after Assignment 3. Claude went through the brief and the rubric with me and showed that most of the points are for documentation, AI reporting and the presentation, not new features. That let me focus on the right things.
 
-**Challenges / limitations:** **[FILL: e.g. review comments were based only on the files I pasted; the AI could not run my site, so I had to test it myself in the browser]**
+It also found mistakes I didn't notice. I had pasted the full URL as the repo name, I had uploaded an old draft of my docs that still had `[FILL]` markers, and uploading through the website had skipped my `.gitignore`.
+
+**Challenges:**
+The first answer said I should add a new feature, and later it corrected that, since the brief doesn't require one. I had to read the brief myself to understand what was really required. Claude also can't test my site in Safari or Firefox or on my phone, so I have to do the compatibility testing myself.
 
 ## 3. Learning Outcomes
 
-**[FILL, in your own words. Cover things you can now explain, such as:]**
-- Why the cards are rendered from a data array instead of written in HTML
-- How the filter → sort → render pipeline works and why `filters` is the single source of state
-- Why the theme uses raw `localStorage` while other data uses the `storage` helper (the `<head>` script reads it unparsed)
-- How form validation, `aria-invalid` and the API error handling (timeout, `response.ok`, retry) work
+- **Read the rubric first:** the points show where the work matters. Here, 40 of 100 points are documentation.
+- **Repository hygiene:** the repo name, file names and `.gitignore` all matter, and uploading through the GitHub website can skip hidden files.
+- **Meaningful commits:** one commit per change, with a clear message and an `Assisted-by` line when AI helped, makes the history easy to follow.
+- **Documentation must match the real project:** a draft with placeholders is worse than no change.
 
 ## 4. Responsible Use & Modifications
 
-**[FILL: describe what you did to review and change the AI suggestions. Be specific and true. Examples of the kind of detail expected:]**
-- Which review comments I accepted, which I rejected, and why
-- What I fixed myself (e.g. saved-filter validation, `timeZone: "UTC"`, honest "demo only" form message)
-- How I tested (browsers, phone width, Lighthouse scores, console errors)
-- That I wrote the project data, content and design decisions myself
+I did not let the AI change my application code for this assignment. The code is my Assignment 3 code, and I can explain every part of it.
 
----
+For the documentation, Claude reused my final Assignment 3 docs and updated them for Assignment 4. I read every change and checked it against my real code and the brief before keeping it. Every commit that contains AI-assisted content has an `Assisted-by: Claude (Opus 5.5)` line.
+
+The full, unedited conversations and the AI-generated drafts are in my evidence ZIP (`202358650-BaderAl-Ghamdi-assignment4-ai-evidence.zip`), which is not committed to this repository.
 
 ## 5. Usage Log
 
@@ -45,10 +43,19 @@ One row per conversation (`C`) or AI-generated artifact (`A`).
 
 | ID | Tool (model) | Date | Purpose | Files affected | What you changed and how you verified it |
 |----|--------------|------|---------|----------------|------------------------------------------|
-| C01 | Claude (Sonnet 5.5) | 2026-11-21 | Guidance on rendering the card grid from JS; reviews of `index.html`, `script.js`, `styles.css`; documentation help | `index.html`, `js/script.js`, `css/styles.css`, `docs/*` | **[FILL]** |
-| A01 | Claude (Sonnet 5.5) | 2026-11-21 | Skeleton outline for `script.js` (comments/TODOs only) | `js/script.js` | **[FILL: what you wrote from it]** |
-| A02 | Claude (Sonnet 5.5) | 2026-11-21 | Skeleton outline for `styles.css` (selector checklist) | `css/styles.css` | **[FILL]** |
-| **[FILL]** | **[any other tool/conversation]** | | | | |
+| C01 | Claude (Sonnet 5.5 / Opus 5.5) | 2026-11-28 | Checked my repos against the Assignment 4 brief; updated docs; made the commits in my browser | `README.md`, `docs/*`, `.gitignore` | Read each change and checked it against my code and the brief |
+| A01 | Claude (Opus 5.5) | 2026-11-28 | Updated README for Assignment 4 | `README.md` | Checked all links and the project structure |
+| A02 | Claude (Opus 5.5) | 2026-11-28 | Updated technical documentation (renamed file, Assignment 4 changes, future work) | `docs/technical-documentation.md` | Checked it against my code |
+| A03 | Claude (Opus 5.5) | 2026-11-28 | This report | `docs/ai-usage-report.md` | Edited it to match what I actually did |
+
+### AI use in the presentation
+
+| Item | AI used? |
+|------|----------|
+| Slides | Not made yet |
+| Script | Not made yet |
+| Voice-over | Not made yet |
+| Video editing | Not made yet |
 
 ---
 
@@ -58,4 +65,4 @@ I declare that this report and the attached evidence document all of my AI use i
 
 **Name:** Bader Alghamdi
 **ID:** 202358650
-**Date:** 2026-11-21
+**Date:** 2026-11-28
