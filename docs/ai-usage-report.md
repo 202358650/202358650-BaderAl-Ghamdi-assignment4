@@ -25,12 +25,12 @@ I had to read the brief myself to understand what was really required. Claude al
 - **Read the rubric first:** the points show where the work matters. Here, 40 of 100 points are documentation.
 - **Repository hygiene:** the repo name, file names and `.gitignore` all matter, and uploading through the GitHub website can skip hidden files.
 - **Meaningful commits:** one commit per change, with a clear message and an `Assisted-by` line when AI helped, makes the history easy to follow.
-- **Documentation must match the real project:**
+- **Documentation must match the real project:** a draft with placeholders or wrong file names is worse than no change, so I checked every file name and link.
   
 ## 4. Responsible Use & Modifications
 
 
-For the documentation, Claude reused my final Assignment 3 docs and help for the updated for Assignment 4. I read every change and checked it against my real code and the brief before keeping it. Every commit that contains AI-assisted content has an `Assisted-by: Claude (Opus 5.5)` line.
+For the documentation, Claude reused my final Assignment 3 docs and helped me update them for Assignment 4. I read every change and checked it against my real code and the brief before keeping it. Every commit that contains AI-assisted content has an `Assisted-by: Claude (Opus 5.5)` line.
 
 The full, unedited conversations and the AI-generated drafts are in my evidence ZIP (`202358650-BaderAl-Ghamdi-assignment4-ai-evidence.zip`), which is not committed to this repository.
 
@@ -40,19 +40,20 @@ One row per conversation (`C`) or AI-generated artifact (`A`).
 
 | ID | Tool (model) | Date | Purpose | Files affected | What you changed and how you verified it |
 |----|--------------|------|---------|----------------|------------------------------------------|
-| C01 | Claude (Sonnet 5.5 / Opus 5.5) | 2026-11-28 | Checked my repos against the Assignment 4 brief; updated docs; made the commits in my browser | `README.md`, `docs/*`, `.gitignore` | Read each change and checked it against my code and the brief |
+| C01 | Claude (Sonnet 5.5 / Opus 5.5) | 2026-11-28 | Checked my repos against the Assignment 4 brief; updated docs; made the commits in my browser; talking points for the video | `README.md`, `docs/*`, `.gitignore` | Read each change and checked it against my code and the brief |
 | A01 | Claude (Opus 5.5) | 2026-11-28 | Updated README for Assignment 4 | `README.md` | Checked all links and the project structure |
 | A02 | Claude (Opus 5.5) | 2026-11-28 | Updated technical documentation (renamed file, Assignment 4 changes, future work) | `docs/technical-documentation.md` | Checked it against my code |
 | A03 | Claude (Opus 5.5) | 2026-11-28 | This report | `docs/ai-usage-report.md` | Edited it to match what I actually did |
+| A04 | Claude (Opus 5.5) | 2026-11-28 | Talking points for the video presentation | `presentation/demo-video.mp4.mov` | Rewrote them in my own words and presented them myself |
 
 ### AI use in the presentation
 
 | Item | AI used? |
 |------|----------|
-| Slides | Not made yet |
-| Script | Not made yet |
-| Voice-over | Not made yet |
-| Video editing | Not made yet |
+| Slides | No. I made them myself from my own template from earlier work |
+| Script | Yes. Claude (C01) helped with the talking points (A04); I rewrote them in my own words |
+| Voice-over | No. My own voice |
+| Video editing | No |
 
 ---
 
@@ -62,4 +63,4 @@ I declare that this report and the attached evidence document all of my AI use i
 
 **Name:** Bader Alghamdi
 **ID:** 202358650
-**Date:** 2026-11-28
+**Date:** 2026-11-29
